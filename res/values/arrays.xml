@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="displays">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="dns_names">
+        <item>Nenhum</item>
+        <item>CloudFlare DNS (Recomendado)</item>
+        <item>Google DNS</item>
+        <item>AdGuard DNS</item>
+    </string-array>
+    <string-array name="duration">
+        <item>1 Mês</item>
+        <item>6 Meses</item>
+        <item>1 Ano</item>
+    </string-array>
+    <string-array name="format_videos">
+        <item>MP4</item>
+        <item>M3U8</item>
+    </string-array>
+    <string-array name="genders">
+        <item>Homem</item>
+        <item>Mulher</item>
+        <item>Prefiro não dizer</item>
+    </string-array>
+    <string-array name="idades">
+        <item>18 Anos</item>
+        <item>16 Anos</item>
+        <item>14 Anos</item>
+        <item>12 Anos</item>
+        <item>10 Anos</item>
+    </string-array>
+    <string-array name="keys_type">
+        <item>CPF</item>
+        <item>CNPJ</item>
+        <item>Celular</item>
+        <item>E-mail</item>
+        <item>Chave aleatória</item>
+    </string-array>
+    <string-array name="list_type">
+        <item>HLS</item>
+        <item>MPEGTS</item>
+        <item>SS IPTV</item>
+    </string-array>
+    <string-array name="movie_requests">
+        <item>Filme</item>
+        <item>Série</item>
+        <item>Anime</item>
+        <item>Desenho</item>
+        <item>Novela</item>
+        <item>Dorama</item>
+        <item>Canal</item>
+    </string-array>
+    <string-array name="nav_item_name">
+        <item>Inicio</item>
+        <item>Filmes</item>
+        <item>Séries</item>
+        <item>Canais</item>
+        <item>Animes</item>
+        <item>Kids</item>
+        <item>Gêneros</item>
+        <item>Assinaturas</item>
+        <item>Configurações</item>
+        <item>Mais Opções</item>
+    </string-array>
+    <string-array name="nav_item_tag">
+        <item>home</item>
+        <item>movies</item>
+        <item>tvseries</item>
+        <item>livetv</item>
+        <item>animes</item>
+        <item>kids</item>
+        <item>genre</item>
+        <item>subscription</item>
+        <item>options</item>
+        <item>more_options</item>
+    </string-array>
+    <string-array name="order_list">
+        <item>Recém Adicionados</item>
+        <item>Mais Assistidos</item>
+        <item>Titulo A-Z</item>
+        <item>Titulo Z-A</item>
+        <item>Ano 2025-1900</item>
+        <item>Ano 1900-2025</item>
+    </string-array>
+    <string-array name="profile_type">
+        <item>Comum</item>
+        <item>Infantil</item>
+    </string-array>
+    <string-array name="reports">
+        <item>Não Reproduz</item>
+        <item>Não Sincronizado</item>
+        <item>Sem Audio</item>
+        <item>Sem Legenda</item>
+        <item>Outros</item>
+    </string-array>
+</resources>

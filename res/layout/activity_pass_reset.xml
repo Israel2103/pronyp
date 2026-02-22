@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="60.0dp">
+        <ImageButton android:id="@id/des_back_iv" android:background="?selectableItemBackgroundBorderless" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" app:srcCompat="@drawable/ic_arrow_back_white" />
+        <TextView android:textSize="23.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Esqueci minha Senha" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dp">
+        <LinearLayout android:orientation="vertical" android:padding="@dimen/spacing_mlarge" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:layout_gravity="center" android:id="@id/logo" android:layout_width="wrap_content" android:layout_height="60.0dp" app:srcCompat="@drawable/logo_default" />
+                <ImageView android:layout_gravity="center" android:id="@id/profile_photo" android:background="@drawable/ic_account_circle_black" android:visibility="gone" android:layout_width="120.0dp" android:layout_height="120.0dp" android:scaleType="centerCrop" app:srcCompat="@drawable/ic_account_circle_black" />
+                <TextView android:textColor="@color/white" android:id="@id/text_login" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="Recupere sua senha informando seu e-mail." android:textAlignment="center" />
+                <TextView android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="Recuperação de senha" />
+                <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:hint="@string/email" app:boxCornerRadiusBottomEnd="25.0dp" app:boxCornerRadiusBottomStart="25.0dp" app:boxCornerRadiusTopEnd="25.0dp" app:boxCornerRadiusTopStart="25.0dp">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@id/email" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:maxLength="60" android:inputType="textEmailAddress" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <Button android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/reset_pass" android:padding="10.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="20.0dp" android:text="Enviar E-mail" android:textAllCaps="false" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/progress_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_middle" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

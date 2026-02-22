@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/screen_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="3.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/screen_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="15.0dp" android:layout_marginBottom="15.0dp" android:layout_weight="1.0" android:layout_marginStart="15.0dp">
+                <com.google.android.material.textfield.TextInputLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Procurar Canal" app:boxCornerRadiusBottomEnd="3.0dp" app:boxCornerRadiusBottomStart="3.0dp" app:boxCornerRadiusTopEnd="3.0dp" app:boxCornerRadiusTopStart="3.0dp" app:boxStrokeColor="@color/stroke_color">
+                    <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/_10sdp" android:id="@id/canal_search" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLines="1" android:singleLine="true" android:maxLength="32" android:inputType="textNoSuggestions" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <Spinner android:id="@id/channel_category" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="5.0dp" />
+                <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="5.0dp" app:cardBackgroundColor="@color/black_1_transarent" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp" app:cardMaxElevation="0.0dp">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <androidx.cardview.widget.CardView android:id="@id/card_channels" android:layout_width="match_parent" android:layout_height="30.0dp" app:cardBackgroundColor="@color/colorPrimary" app:cardElevation="0.0dp">
+                            <TextView android:textStyle="bold" android:layout_gravity="center" android:id="@id/total_channels" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Todos os Canais (0)" />
+                        </androidx.cardview.widget.CardView>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+            <LinearLayout android:id="@id/screen_2" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_margin="15.0dp" android:layout_weight="2.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="3.0">
+                    <LinearLayout android:id="@id/player_screen" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="2.0">
+                        <androidx.cardview.widget.CardView android:id="@id/player_card" android:layout_width="match_parent" android:layout_height="match_parent" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                                <FrameLayout android:id="@id/player_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+                                    <com.google.android.exoplayer2.ui.PlayerView android:id="@id/live_player" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent" app:controller_layout_id="@layout/live_player" />
+                                </FrameLayout>
+                            </RelativeLayout>
+                        </androidx.cardview.widget.CardView>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="0.3">
+                        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="2.0">
+                            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.5">
+                                <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="match_parent" app:cardBackgroundColor="@color/black_1_transarent" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp" app:cardMaxElevation="0.0dp">
+                                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view_server" android:layout_width="match_parent" android:layout_height="match_parent" />
+                                </androidx.cardview.widget.CardView>
+                            </LinearLayout>
+                            <LinearLayout android:gravity="end|center" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="0.5">
+                                <androidx.cardview.widget.CardView android:id="@id/report_btn" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="@drawable/poster_holder" app:cardBackgroundColor="@color/red_400" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp" app:cardMaxElevation="0.0dp">
+                                    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8.0dp">
+                                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_flag_outline_24" />
+                                        <TextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reportar" />
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="0.7">
+                        <LinearLayout android:orientation="horizontal" android:background="@color/black_1_transarent" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="Horario" android:layout_weight="0.3" android:paddingStart="10.0dp" />
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="Nome do Programa" android:layout_weight="0.3" />
+                        </LinearLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/program_rv" android:layout_width="match_parent" android:layout_height="match_parent" />
+                        <ProgressBar android:layout_gravity="center" android:id="@id/progressBarEpg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-65.0dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <ProgressBar android:id="@id/progressBar" android:visibility="visible" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerInParent="true" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="80.0dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="match_parent" android:layout_height="380.0dp" android:src="@drawable/bg_no_item_city" android:layout_alignParentBottom="true" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xxlarge" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:textStyle="bold" android:id="@id/tv_noitem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:text="@string/no_item_found" />
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/grey_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_medium" android:textAlignment="center" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

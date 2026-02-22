@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_gravity="fill_horizontal" android:id="@id/item" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="150.0dp" android:layout_margin="5.0dp" android:foreground="@drawable/poster_holder" app:cardBackgroundColor="#ffd500" app:cardCornerRadius="5.0sp" app:cardPreventCornerOverlap="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/logo" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="120.0dp" app:srcCompat="@drawable/paypal_logo" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="match_parent" android:text="PagSeguro (PagBank)" android:lines="2" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

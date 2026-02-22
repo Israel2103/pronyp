@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/baseline_more_horiz_24" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Mais Opções" android:layout_weight="1.0" android:textAlignment="center" />
+            <ImageView android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:focusable="true" android:clickable="true" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="3.0">
+                <androidx.cardview.widget.CardView android:id="@id/request_btn" android:focusable="true" android:layout_width="0.0dp" android:layout_height="80.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginEnd="5.0dp" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/menu_movies_item" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fazer Pedido" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@id/my_data" android:focusable="true" android:layout_width="0.0dp" android:layout_height="80.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginEnd="5.0dp" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/baseline_account_box_24" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Meus Dados" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@id/device_btn" android:focusable="true" android:layout_width="0.0dp" android:layout_height="80.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_baseline_key_24" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Token de Acesso" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:weightSum="3.0">
+                <androidx.cardview.widget.CardView android:id="@id/adult_btn" android:focusable="true" android:layout_width="0.0dp" android:layout_height="80.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginEnd="5.0dp" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/of_icon" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Conteúdo +18" android:textAlignment="center" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@id/sign_out_btn" android:focusable="true" android:layout_width="0.0dp" android:layout_height="80.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginEnd="5.0dp" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_exit_app" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sair da Conta" android:textAlignment="center" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

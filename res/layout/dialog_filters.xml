@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_filter" />
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Filtros Avançados" android:layout_weight="1.0" android:textAlignment="center" />
+                <ImageButton android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" android:contentDescription="Fechar" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/filter_type" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filtrar por:" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:weightSum="2.0">
+                            <androidx.cardview.widget.CardView android:id="@id/filter_movies" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="40.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" app:cardCornerRadius="5.0dp">
+                                <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/outline_movie_24" />
+                                    <TextView android:textSize="@dimen/_12sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filmes" android:layout_marginStart="5.0dp" />
+                                </LinearLayout>
+                            </androidx.cardview.widget.CardView>
+                            <androidx.cardview.widget.CardView android:id="@id/filter_tvseries" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="40.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginStart="5.0dp" app:cardCornerRadius="5.0dp">
+                                <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/menu_tvseries_item" />
+                                    <TextView android:textSize="@dimen/_12sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Séries" android:layout_marginStart="5.0dp" />
+                                </LinearLayout>
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <Button android:textStyle="bold" android:textColor="@color/white" android:id="@id/apply_filters" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Aplicar" android:textAllCaps="false" android:letterSpacing="0.0" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:left="13.0px" android:right="13.0px">
+        <shape android:shape="oval">
+            <solid android:color="#66ffffff" />
+            <corners android:radius="5.0px" />
+            <size android:height="10.0px" android:width="10.0px" />
+        </shape>
+    </item>
+</layer-list>

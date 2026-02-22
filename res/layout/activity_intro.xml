@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:id="@id/background_intro" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+        <ImageView android:background="#a8000000" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="4.0">
+            <RelativeLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="3.0">
+                <TextView android:textSize="35.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/intro_text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filmes, séries e muito mais, sem limites" android:layout_centerInParent="true" android:textAlignment="center" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" />
+                <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/intro_text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="Assista onde quiser e quando quiser." android:layout_below="@id/intro_text1" android:layout_centerInParent="true" android:textAlignment="center" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:background="#80000000" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center|top" android:layout_width="100.0dp" android:layout_height="80.0dp" app:srcCompat="@drawable/logo_default" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="-80.0dp">
+                    <TextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Faça o login ou crie sua conta agora mesmo." android:textAlignment="center" />
+                    <androidx.cardview.widget.CardView android:id="@id/goto_login" android:focusable="true" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginTop="10.0dp" android:foreground="@drawable/poster_holder" app:cardBackgroundColor="#303030" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                        <TextView android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fazer Login" />
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@id/goto_register" android:focusable="true" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginTop="10.0dp" android:foreground="@drawable/poster_holder" app:cardBackgroundColor="@color/green_500" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                        <TextView android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Registrar-se" />
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

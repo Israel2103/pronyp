@@ -1,0 +1,34 @@
+.class public interface abstract Lio/nn/lpop/Nh;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract c(J)J
+.end method
+
+.method public abstract d(JJ)J
+.end method
+
+.method public abstract e(JJ)J
+.end method
+
+.method public abstract f(JJ)J
+.end method
+
+.method public abstract g(JJ)J
+.end method
+
+.method public abstract h(J)Lio/nn/lpop/TX;
+.end method
+
+.method public abstract i()Z
+.end method
+
+.method public abstract j()J
+.end method
+
+.method public abstract k(J)J
+.end method
+
+.method public abstract l(JJ)J
+.end method

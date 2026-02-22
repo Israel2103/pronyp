@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/appBar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/black_window_light" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <ScrollView android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/appBar">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:id="@id/notify_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_notification_2" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notificação" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Receber notificações e alertas do app" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/notify_switch" android:background="?selectableItemBackground" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/adult_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/baseline_no_adult_content_24" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Desbloquear Conteúdo Adulto" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Desbloquear a categoria +18 localizada no menu superior na última sessão" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/red_400" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Se você for menor de 18 anos favor não habilitar essa opção" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/adult_switch" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ffmpeg_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ffmpeg" app:tint="@color/white" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Extensão FFmpeg" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Habilite essa opção caso tenha problemas de áudio" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/ffmpeg_switch" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/codec_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/baseline_local_fire_department_24" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Codec de Software" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Habilite essa opção caso tenha problemas de reprodução" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/codec_switch" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/subtitle_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_subtitle" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Desligar Legendas" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Habilite essa opção caso queira que as legendas sempre inicie desligada." />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/subtitle_switch" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/visible_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_visible" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Marcar Como Visto" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Habilite essa opção caso queira que conteúdos seja marcados como visto automaticamente" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/visible_switch" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/copyright_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_image" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Anti Copyright" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Colocar filtro de desfoque em todas as capas de Filmes e Séries do app." />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/copyright_switch" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/debug_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/baseline_android_24" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Modo Debug" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Opção de desenvolvedor, apenas para testes." />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/debug_switch" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/lyt_dns" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/baseline_signal_cellular_alt_24" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DNS Sobre HTTPS" />
+                    <TextView android:textSize="12.0sp" android:id="@id/tv_dns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DNS Atual: none" />
+                </LinearLayout>
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/contact_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_phone_book" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="E-mail de Contato" />
+                    <TextView android:textSize="12.0sp" android:id="@id/email_contact_bt" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_copyright" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Copyright" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copyright_text" />
+                </LinearLayout>
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/share_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_share" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Compartilhar" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Compartilhar aplicativo" />
+                </LinearLayout>
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/terms_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_accepted" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Termos e Condições" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Veja nossos termos condições" />
+                </LinearLayout>
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/dmca_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_info" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Politica DMCA" />
+                    <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Veja nossa politica de DMCA" />
+                </LinearLayout>
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/version_lyt" android:background="@drawable/poster_holder" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+                <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_baseline_update_24" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Versão do Aplicativo" />
+                    <TextView android:textSize="12.0sp" android:id="@id/revision" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Versão atual: " />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

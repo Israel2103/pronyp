@@ -1,0 +1,7 @@
+.class public interface abstract Lio/nn/lpop/bQ;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+.end method

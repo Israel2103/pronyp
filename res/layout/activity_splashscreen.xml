@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/backcolor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+        <ImageView android:id="@id/logo_screen" android:layout_width="match_parent" android:layout_height="100.0dp" android:src="@drawable/logo_default" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:id="@id/sugestions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="O Melhor e mais completo, VisionCine!" android:textAlignment="center" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingBottom="25.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerInParent="true">
+        <ProgressBar android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" style="?android:progressBarStyle" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/version_text" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version:" android:layout_alignParentBottom="true" android:paddingStart="5.0dp" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/version_code" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.3.2" android:layout_alignParentBottom="true" android:paddingStart="5.0dp" android:layout_toEndOf="@id/version_text" />
+</RelativeLayout>

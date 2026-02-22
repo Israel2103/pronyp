@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/menu_home_item" android:id="@id/home" android:title="@string/home" app:showAsAction="APKTOOL_DUMMY_0x7f0b02a0" />
+    <item android:icon="@drawable/menu_movies_item" android:id="@id/movies" android:title="@string/movie" app:showAsAction="APKTOOL_DUMMY_0x7f0b02a0" />
+    <item android:id="@null" android:title="" app:showAsAction="APKTOOL_DUMMY_0x7f0b02a0" />
+    <item android:icon="@drawable/menu_tvseries_item" android:id="@id/tvseries" android:title="@string/tv_series" app:showAsAction="APKTOOL_DUMMY_0x7f0b02a0" />
+    <item android:icon="@drawable/outline_person_24" android:id="@id/profile_image" android:title="%name%" app:showAsAction="APKTOOL_DUMMY_0x7f0b02a0" />
+</menu>

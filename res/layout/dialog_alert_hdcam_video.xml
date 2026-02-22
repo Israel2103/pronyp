@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_info" />
+            <TextView android:textSize="@dimen/_13sdp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/episode_title" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="AVISO IMPORTANTE!" android:layout_weight="1.0" android:textAlignment="center" />
+            <ImageButton android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" android:contentDescription="Fechar" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/_9sdp" android:textColor="@color/white" android:id="@id/episodeDesc" android:padding="5.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Este filme está disponível com áudio e imagem gravados diretamente do cinema. No entanto, é provável que durante a reprodução ocorram anúncios incorporados, os quais não fazem parte do aplicativo e estão além do nosso controle.\n\nÉ fundamental destacar que os anúncios não são gerados ou controlados por nossa plataforma. Eles são inseridos durante a gravação original do conteúdo e, portanto, não podemos influenciar sua presença ou duração." />
+            <Button android:textColor="@color/white" android:id="@id/confirm" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Entendi" android:textAllCaps="false" android:letterSpacing="0.0" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

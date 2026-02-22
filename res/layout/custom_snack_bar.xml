@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_middle" app:cardBackgroundColor="@android:color/white" app:cardCornerRadius="@dimen/spacing_medium" app:cardElevation="1.0dp" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_large" android:paddingTop="@dimen/spacing_middle" android:paddingRight="@dimen/spacing_large" android:paddingBottom="@dimen/spacing_middle" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textAppearance="@style/TextAppearance.AppCompat.Subhead" android:textColor="@color/grey_90" android:gravity="center" android:id="@id/snackBarInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/download_started_on_notification_bar" app:fontFamily="sans-serif-medium" />
+                <TextView android:textAppearance="@style/TextAppearance.AppCompat.Caption" android:textColor="@color/grey_40" android:gravity="center" android:id="@id/file_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Foi removido" />
+            </LinearLayout>
+            <View android:id="@id/separator" android:background="@color/grey_20" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/spacing_large" android:layout_marginRight="@dimen/spacing_large" />
+            <TextView android:textAppearance="@style/TextAppearance.AppCompat.Body2" android:textColor="@color/colorPrimary" android:id="@id/tv_undo" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VER" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

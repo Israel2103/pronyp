@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/select_server" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_margin="5.0dp" android:foreground="@drawable/poster_holder" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/_7sdp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/name" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:layout_centerInParent="true" android:textAlignment="center" />
+        <androidx.cardview.widget.CardView android:id="@id/is_cc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" app:cardBackgroundColor="@color/white" app:cardCornerRadius="5.0dp">
+            <TextView android:textSize="@dimen/_4sdp" android:textStyle="bold" android:textColor="@color/black" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="C C" />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/server_premium" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="5.0dp">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/server_background" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_star_solid" />
+                <TextView android:textSize="@dimen/_4sdp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/server_name" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Servidor Premium" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/format_video" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:cardBackgroundColor="@color/white" app:cardCornerRadius="5.0dp">
+            <TextView android:textSize="@dimen/_4sdp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/video_format_text" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MP4" />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/has_extra" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" app:cardBackgroundColor="@color/white" app:cardCornerRadius="5.0dp">
+            <TextView android:textSize="@dimen/_4sdp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/has_data" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Multi Qualidade" />
+        </androidx.cardview.widget.CardView>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,82 @@
+.class public final Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar$a;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lio/nn/lpop/ie;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar;->getComponents()Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# static fields
+.field public static final a:Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar$a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar$a;
+
+    invoke-direct {v0}, Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar$a;-><init>()V
+
+    sput-object v0, Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar$a;->a:Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar$a;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic a(Lio/nn/lpop/ce;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lcom/google/firebase/ktx/FirebaseCommonKtxRegistrar$a;->b(Lio/nn/lpop/ce;)Lio/nn/lpop/Wf;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final b(Lio/nn/lpop/ce;)Lio/nn/lpop/Wf;
+    .locals 2
+
+    const-class v0, Lio/nn/lpop/E7;
+
+    const-class v1, Ljava/util/concurrent/Executor;
+
+    invoke-static {v0, v1}, Lio/nn/lpop/WV;->a(Ljava/lang/Class;Ljava/lang/Class;)Lio/nn/lpop/WV;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Lio/nn/lpop/ce;->i(Lio/nn/lpop/WV;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    const-string v0, "c.get(Qualified.qualifie\u2026a, Executor::class.java))"
+
+    invoke-static {p1, v0}, Lio/nn/lpop/lE;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Ljava/util/concurrent/Executor;
+
+    invoke-static {p1}, Lio/nn/lpop/ts;->a(Ljava/util/concurrent/Executor;)Lio/nn/lpop/Wf;
+
+    move-result-object p1
+
+    return-object p1
+.end method

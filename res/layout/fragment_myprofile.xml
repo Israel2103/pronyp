@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2.0">
+                    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <ImageView android:id="@id/profile_image" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_account_circle_black" />
+                    </RelativeLayout>
+                    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="10.0dp">
+                        <LinearLayout android:orientation="vertical" android:id="@id/open_profile" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/profile_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Olá! %username%" android:singleLine="true" />
+                            <TextView android:textSize="11.0sp" android:textColor="#b6b6b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Veja seu perfil" android:singleLine="true" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                        <LinearLayout android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="match_parent">
+                            <ImageButton android:id="@null" android:background="?selectableItemBackgroundBorderless" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginEnd="5.0dp" app:srcCompat="@drawable/ic_exit_app" />
+                            <ImageButton android:layout_gravity="end" android:id="@null" android:background="?selectableItemBackgroundBorderless" android:layout_width="32.0dp" android:layout_height="32.0dp" app:srcCompat="@drawable/baseline_notifications_none_24" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <androidx.cardview.widget.CardView android:id="@id/subscribe_card" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" app:cardBackgroundColor="#707273" app:cardCornerRadius="10.0dp">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="45.0dp" android:weightSum="2.0">
+                            <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                                <TextView android:textSize="12.0sp" android:layout_gravity="center" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Torne se membro Premium e obtenha as seguintes vantagens" android:textAlignment="center" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                                    <androidx.cardview.widget.CardView android:id="@id/subscribe_bt" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_centerInParent="true" app:cardBackgroundColor="#ffc107" app:cardCornerRadius="15.0dp" app:cardElevation="5.0dp" app:cardMaxElevation="5.0dp">
+                                        <TextView android:textSize="15.0sp" android:textStyle="bold" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ir Para Planos" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                                    </androidx.cardview.widget.CardView>
+                                </RelativeLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:orientation="horizontal" android:background="#333333" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" android:weightSum="3.0">
+                            <LinearLayout android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                        <ImageView android:layout_gravity="center" android:background="@drawable/baseline_not_interested_24" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                                        <TextView android:textSize="12.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sem\nAnuncios" android:layout_marginStart="5.0dp" />
+                                    </LinearLayout>
+                                </RelativeLayout>
+                            </LinearLayout>
+                            <LinearLayout android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                        <ImageView android:layout_gravity="center" android:background="@drawable/ic_download_ep" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                                        <TextView android:textSize="12.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Baixar\nFilmes e Séries" android:layout_marginStart="5.0dp" />
+                                    </LinearLayout>
+                                </RelativeLayout>
+                            </LinearLayout>
+                            <LinearLayout android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                        <ImageView android:layout_gravity="center" android:background="@drawable/ic_dvr" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                                        <TextView android:textSize="12.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Canais\nde TV ao Vivo" android:layout_marginStart="5.0dp" />
+                                    </LinearLayout>
+                                </RelativeLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textAppearance="@style/TextAppearance.Medium.Bold" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Minha Coleção" android:layout_weight="1.0" />
+                        <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dp" android:text="@string/more" style="@style/Widget.AppCompat.Button.Borderless" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="3.0" android:layout_below="@id/title">
+                        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_weight="1.0" layout="@layout/card_item_view" />
+                        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_weight="1.0" layout="@layout/card_item_view" />
+                        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_weight="1.0" layout="@layout/card_item_view" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title2" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textAppearance="@style/TextAppearance.Medium.Bold" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Minha Coleção" android:layout_weight="1.0" />
+                        <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dp" android:text="@string/more" style="@style/Widget.AppCompat.Button.Borderless" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="3.0" android:layout_below="@id/title2">
+                        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_weight="1.0" layout="@layout/card_item_view" />
+                        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_weight="1.0" layout="@layout/card_item_view" />
+                        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_weight="1.0" layout="@layout/card_item_view" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</RelativeLayout>

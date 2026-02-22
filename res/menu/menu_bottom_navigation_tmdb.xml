@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/outline_home_24" android:id="@id/home" android:title="@string/home" />
+    <item android:icon="@drawable/outline_movie_24" android:id="@id/movies" android:title="@string/movie" />
+    <item android:icon="@drawable/outline_local_movies_24" android:id="@id/tvseries" android:title="@string/tv_series" />
+    <item android:icon="@drawable/ic_info" android:id="@id/info" android:title="Informações" />
+</menu>

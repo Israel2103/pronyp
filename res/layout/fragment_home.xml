@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ProgressBar android:id="@id/progressBar" android:focusable="false" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerInParent="true" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/notification_rv" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="@dimen/_200sdp" android:weightSum="3.0">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:weightSum="3.0" android:layout_weight="2.5">
+                            <androidx.cardview.widget.CardView android:id="@id/slider_layout_1" android:focusable="true" android:clickable="true" android:clipChildren="true" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_margin="5.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="2.5" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                <com.youth.banner.Banner android:id="@id/mBannerLarger" android:focusable="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" app:banner_layout="@layout/banner_custom_viewpager" app:image_scale_type="fit_xy" app:indicator_drawable_selected="@drawable/shape_indicator_selected_radius" app:indicator_drawable_unselected="@drawable/shape_indicator_unselected_radius" app:indicator_height="10.0px" app:indicator_margin="0.0px" app:indicator_selected_height="10.0px" app:indicator_selected_width="36.0px" app:indicator_width="36.0px" app:title_background="@color/transparent" app:title_textsize="@dimen/_9sdp" />
+                            </androidx.cardview.widget.CardView>
+                            <LinearLayout android:orientation="horizontal" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:weightSum="5.0" android:layout_weight="0.5">
+                                <androidx.cardview.widget.CardView android:id="@id/card_latest" android:focusable="true" android:nextFocusUp="@id/slider_layout_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" app:cardBackgroundColor="#303030" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                                        <ImageView android:layout_width="@dimen/_14sdp" android:layout_height="@dimen/_14sdp" android:src="@drawable/baseline_fiber_new_24" />
+                                        <TextView android:textSize="@dimen/_7sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lançamentos" android:maxLines="1" />
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+                                <androidx.cardview.widget.CardView android:id="@id/card_hot" android:focusable="true" android:nextFocusUp="@id/slider_layout_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginStart="5.0dp" app:cardBackgroundColor="#303030" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                                        <ImageView android:layout_width="@dimen/_14sdp" android:layout_height="@dimen/_14sdp" android:src="@drawable/baseline_whatshot_24" />
+                                        <TextView android:textSize="@dimen/_7sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Em Alta" />
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+                                <androidx.cardview.widget.CardView android:id="@id/card_tvseries_updated" android:focusable="true" android:nextFocusUp="@id/slider_layout_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginStart="5.0dp" app:cardBackgroundColor="#303030" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                                        <ImageView android:layout_width="@dimen/_14sdp" android:layout_height="@dimen/_14sdp" android:src="@drawable/menu_tvseries_item" />
+                                        <TextView android:textSize="@dimen/_7sdp" android:textStyle="bold" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Séries Atualizadas" android:maxLines="1" />
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+                                <androidx.cardview.widget.CardView android:id="@id/card_history" android:focusable="true" android:nextFocusUp="@id/slider_layout_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginStart="5.0dp" app:cardBackgroundColor="#303030" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                                        <ImageView android:layout_width="@dimen/_14sdp" android:layout_height="@dimen/_14sdp" android:src="@drawable/baseline_history_24" />
+                                        <TextView android:textSize="@dimen/_7sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Histórico" />
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+                                <androidx.cardview.widget.CardView android:id="@id/card_live_free" android:focusable="true" android:nextFocusRight="@id/card_poster1" android:nextFocusUp="@id/slider_layout_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginStart="5.0dp" app:cardBackgroundColor="#303030" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                                        <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" app:cardBackgroundColor="@color/red_600" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp" app:cardMaxElevation="0.0dp">
+                                            <TextView android:textSize="@dimen/_5sdp" android:textStyle="bold" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NEW" />
+                                        </androidx.cardview.widget.CardView>
+                                        <ImageView android:layout_width="@dimen/_14sdp" android:layout_height="@dimen/_14sdp" android:src="@drawable/outline_live_tv_24" android:layout_above="@id/textChannel" android:layout_centerInParent="true" />
+                                        <TextView android:textSize="@dimen/_7sdp" android:textStyle="bold" android:id="@id/textChannel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="Canais Grátis" android:maxLines="1" android:layout_alignParentBottom="true" android:textAlignment="center" />
+                                    </RelativeLayout>
+                                </androidx.cardview.widget.CardView>
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_weight="1.0" android:paddingEnd="5.0dp">
+                            <androidx.cardview.widget.CardView android:id="@id/card_poster1" android:focusable="true" android:nextFocusRight="@id/card_poster2" android:layout_width="match_parent" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                <com.youth.banner.Banner android:id="@id/mBannerPoster1" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" app:banner_layout="@layout/banner_custom_viewpager" app:image_scale_type="fit_xy" app:indicator_drawable_selected="@drawable/shape_indicator_selected_radius" app:indicator_drawable_unselected="@drawable/shape_indicator_unselected_radius" app:indicator_height="10.0px" app:indicator_margin="0.0px" app:indicator_selected_height="10.0px" app:indicator_selected_width="36.0px" app:indicator_width="36.0px" app:title_background="@color/transparent" app:title_textsize="32.0px" />
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_weight="1.0" android:paddingEnd="5.0dp">
+                            <androidx.cardview.widget.CardView android:id="@id/card_poster2" android:focusable="true" android:nextFocusLeft="@id/card_poster1" android:layout_width="match_parent" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                <com.youth.banner.Banner android:id="@id/mBannerPoster2" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" app:banner_layout="@layout/banner_custom_viewpager" app:image_scale_type="fit_xy" app:indicator_drawable_selected="@drawable/shape_indicator_selected_radius" app:indicator_drawable_unselected="@drawable/shape_indicator_unselected_radius" app:indicator_height="10.0px" app:indicator_margin="0.0px" app:indicator_selected_height="10.0px" app:indicator_selected_width="36.0px" app:indicator_width="36.0px" app:title_background="@color/transparent" app:title_textsize="32.0px" />
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/event_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/eventTitleLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/TextAppearance.Medium.Bold" android:id="@id/tv_event" android:padding="@dimen/_5sdp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/events" android:layout_weight="1.0" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/event_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/eventTitleLayout" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/genre_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/genreTitleLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/TextAppearance.Medium.Bold" android:id="@id/tv_genre" android:padding="@dimen/_5sdp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/explore_by_genre" android:layout_weight="1.0" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/genre_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/genreTitleLayout" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="match_parent" android:layout_height="380.0dp" android:src="@drawable/bg_no_item_city" android:scaleType="fitXY" android:layout_alignParentBottom="true" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xxlarge" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:textStyle="bold" android:id="@id/tv_noitem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:text="@string/no_item_found" />
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/grey_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_medium" android:textAlignment="center" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

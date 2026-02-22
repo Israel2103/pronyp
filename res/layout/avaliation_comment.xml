@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/card" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_medium" android:foreground="@drawable/poster_holder" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="3.0">
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="0.5">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/image" android:layout_width="@dimen/_21sdp" android:layout_height="@dimen/_21sdp" android:src="@drawable/ic_account_circle_black" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:padding="3.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.5">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/_6sdp" android:gravity="center_vertical" android:id="@id/profile_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bsilico Eat" android:maxLines="1" android:singleLine="true" android:maxLength="60" />
+                    <TextView android:textSize="@dimen/_4sdp" android:textColor="#818181" android:id="@id/userId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="#123" android:singleLine="true" android:layout_centerVertical="true" android:textAllCaps="false" android:layout_marginStart="3.0dp" android:layout_toEndOf="@id/profile_name" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/_4sdp" android:textColor="@color/bottomifyPassiveColorLight" android:id="@id/date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="01/01/1990 12:00" android:maxLines="1" android:singleLine="true" />
+                <per.wsj.library.AndRatingBar android:id="@id/rating_star_indicator" android:layout_width="wrap_content" android:layout_height="@dimen/_8sdp" android:layout_marginTop="2.0dp" android:rating="2.5" android:isIndicator="true" />
+                <TextView android:textSize="@dimen/_7sdp" android:textColor="@color/white" android:id="@id/comments" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Gostei muito do filme me lembra muitas coisa quando eu era criança o filme era muito legal" android:maxLength="300" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

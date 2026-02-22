@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="5.0dp" app:cardElevation="2.0dp">
+        <RelativeLayout android:background="@color/grey_transparent" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0sp" android:id="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ad" />
+            <ImageView android:id="@id/startapp_nativead_image" android:layout_width="72.0dp" android:layout_height="72.0dp" android:layout_marginTop="2.0dp" android:layout_marginBottom="10.0dp" android:src="@mipmap/ic_launcher" android:layout_below="@null" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            <TextView android:textSize="18.0sp" android:id="@id/startapp_nativead_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxLines="1" android:layout_below="@null" android:layout_toEndOf="@id/startapp_nativead_image" />
+            <TextView android:textSize="16.0sp" android:id="@id/startapp_nativead_details" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/startapp_nativead_title" android:layout_toEndOf="@id/startapp_nativead_image" />
+            <TextView android:id="@id/startapp_nativead_ratings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/startapp_nativead_details" android:layout_toEndOf="@id/startapp_nativead_image" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/startapp_nativead_details" android:layout_marginStart="20.0dp" android:layout_toEndOf="@id/startapp_nativead_ratings" />
+            <Button android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Baixar Agora" android:layout_below="@id/startapp_nativead_image" android:textAllCaps="false" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

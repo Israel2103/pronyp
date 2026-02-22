@@ -1,0 +1,132 @@
+.class final Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroidx/lifecycle/f;
+.implements Lio/nn/lpop/Oa;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/activity/OnBackPressedDispatcher;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "LifecycleOnBackPressedCancellable"
+.end annotation
+
+
+# instance fields
+.field private final a:Landroidx/lifecycle/d;
+
+.field private final b:Lio/nn/lpop/zQ;
+
+.field private c:Lio/nn/lpop/Oa;
+
+.field final synthetic d:Landroidx/activity/OnBackPressedDispatcher;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/d;Lio/nn/lpop/zQ;)V
+    .locals 1
+
+    const-string v0, "lifecycle"
+
+    invoke-static {p2, v0}, Lio/nn/lpop/lE;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "onBackPressedCallback"
+
+    invoke-static {p3, v0}, Lio/nn/lpop/lE;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->d:Landroidx/activity/OnBackPressedDispatcher;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->a:Landroidx/lifecycle/d;
+
+    iput-object p3, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->b:Lio/nn/lpop/zQ;
+
+    invoke-virtual {p2, p0}, Landroidx/lifecycle/d;->a(Lio/nn/lpop/EG;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lio/nn/lpop/FG;Landroidx/lifecycle/d$a;)V
+    .locals 1
+
+    const-string v0, "source"
+
+    invoke-static {p1, v0}, Lio/nn/lpop/lE;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p1, "event"
+
+    invoke-static {p2, p1}, Lio/nn/lpop/lE;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object p1, Landroidx/lifecycle/d$a;->ON_START:Landroidx/lifecycle/d$a;
+
+    if-ne p2, p1, :cond_0
+
+    iget-object p1, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->d:Landroidx/activity/OnBackPressedDispatcher;
+
+    iget-object p2, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->b:Lio/nn/lpop/zQ;
+
+    invoke-virtual {p1, p2}, Landroidx/activity/OnBackPressedDispatcher;->i(Lio/nn/lpop/zQ;)Lio/nn/lpop/Oa;
+
+    move-result-object p1
+
+    iput-object p1, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->c:Lio/nn/lpop/Oa;
+
+    goto :goto_0
+
+    :cond_0
+    sget-object p1, Landroidx/lifecycle/d$a;->ON_STOP:Landroidx/lifecycle/d$a;
+
+    if-ne p2, p1, :cond_1
+
+    iget-object p1, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->c:Lio/nn/lpop/Oa;
+
+    if-eqz p1, :cond_2
+
+    invoke-interface {p1}, Lio/nn/lpop/Oa;->cancel()V
+
+    goto :goto_0
+
+    :cond_1
+    sget-object p1, Landroidx/lifecycle/d$a;->ON_DESTROY:Landroidx/lifecycle/d$a;
+
+    if-ne p2, p1, :cond_2
+
+    invoke-virtual {p0}, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->cancel()V
+
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public cancel()V
+    .locals 1
+
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->a:Landroidx/lifecycle/d;
+
+    invoke-virtual {v0, p0}, Landroidx/lifecycle/d;->c(Lio/nn/lpop/EG;)V
+
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->b:Lio/nn/lpop/zQ;
+
+    invoke-virtual {v0, p0}, Lio/nn/lpop/zQ;->i(Lio/nn/lpop/Oa;)V
+
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->c:Lio/nn/lpop/Oa;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lio/nn/lpop/Oa;->cancel()V
+
+    :cond_0
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->c:Lio/nn/lpop/Oa;
+
+    return-void
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/notification_image" android:layout_width="80.0dp" android:layout_height="match_parent" android:src="@drawable/ic_image" android:scaleType="fitXY" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp">
+        <TextView android:id="@id/notification_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Title Message" style="@style/TextAppearance.Compat.Notification.Title" />
+        <TextView android:textSize="12.0sp" android:id="@id/notification_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Info Message" style="@style/TextAppearance.Compat.Notification.Info" />
+    </LinearLayout>
+</LinearLayout>

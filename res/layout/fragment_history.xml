@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:maxads="http://schemas.applovin.com/android/1.0" xmlns:shimmer="http://schemas.android.com/apk/res-auto">
+    <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerInParent="true" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RelativeLayout android:id="@id/continue_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/continueTitleLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <TextView android:textAppearance="@style/TextAppearance.Medium.Bold" android:id="@id/tv_continue" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Continuar Assistindo" android:layout_weight="1.0" />
+                                <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_clear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="@drawable/poster_holder" android:minWidth="0.0dp" android:text="Limpar" style="@style/Widget.AppCompat.Button.Borderless" />
+                            </LinearLayout>
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/continue_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/continueTitleLayout" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/mylist_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/mylistTitleLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <TextView android:textAppearance="@style/TextAppearance.Medium.Bold" android:id="@id/tv_mylist" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Minha Lista" android:layout_weight="1.0" />
+                                <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_more_mylist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="@drawable/poster_holder" android:minWidth="0.0dp" android:text="@string/more" style="@style/Widget.AppCompat.Button.Borderless" />
+                            </LinearLayout>
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/mylist_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/mylistTitleLayout" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </LinearLayout>
+    </RelativeLayout>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="match_parent" android:layout_height="380.0dp" android:src="@drawable/bg_no_item_city" android:scaleType="fitXY" android:layout_alignParentBottom="true" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xxlarge" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:textStyle="bold" android:id="@id/tv_noitem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:text="@string/no_item_found" />
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/grey_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_medium" android:textAlignment="center" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

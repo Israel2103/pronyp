@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_warning_white_24dp" />
+            <TextView android:textSize="@dimen/_16sdp" android:textStyle="bold" android:textColor="@color/white" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Play Service Error" android:layout_weight="1.0" android:textAlignment="center" />
+            <ImageButton android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" android:contentDescription="Fechar" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/_12sdp" android:textColor="@color/white" android:padding="5.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ocorreu uma falha ao tentar efetuar o login com a sua conta Google.\n\nPor favor efetue o login com o Token" android:textAlignment="center" />
+            <Button android:textSize="@dimen/_12sdp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/goto_login_token" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Entrar com o com Token" android:textAllCaps="false" android:letterSpacing="0.0" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/calendar" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Data de Nascimento" android:layout_weight="1.0" android:textAlignment="center" />
+            <ImageView android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:focusable="true" android:clickable="true" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Selecione sua nova data de nascimento para atualizar no seu cadastro" android:textAlignment="center" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+                <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/white" android:id="@id/openCalendar" android:nextFocusDown="@id/password_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Data de Nascimento" app:boxBackgroundMode="filled" app:boxCornerRadiusBottomEnd="0.0dp" app:boxCornerRadiusBottomStart="0.0dp" app:boxCornerRadiusTopEnd="0.0dp" app:boxCornerRadiusTopStart="0.0dp" app:endIconDrawable="@drawable/calendar" app:endIconMode="custom" app:endIconTint="@color/white">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@id/date_birth" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:maxLength="10" android:inputType="date" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="15.0dp">
+                <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Senha Atual:" app:boxBackgroundMode="filled" app:boxCornerRadiusBottomEnd="0.0dp" app:boxCornerRadiusBottomStart="0.0dp" app:boxCornerRadiusTopEnd="0.0dp" app:boxCornerRadiusTopStart="0.0dp" app:endIconMode="password_toggle" app:endIconTint="@color/white" app:passwordToggleEnabled="true">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@id/password_input" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:maxLength="30" android:inputType="textPassword" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <Button android:textColor="@color/white" android:id="@id/save_settings" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Salvar" android:textAllCaps="false" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

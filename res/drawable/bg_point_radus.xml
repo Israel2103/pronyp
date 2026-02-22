@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <solid android:color="#4dffffff" />
+    <corners android:radius="100.0dp" />
+    <size android:height="10.0dp" android:width="10.0dp" />
+</shape>

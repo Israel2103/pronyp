@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolbar" layout="@layout/app_bar_layout" />
+    <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerInParent="true" />
+    <ScrollView android:id="@id/scrollView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/toolbar">
+        <LinearLayout android:orientation="vertical" android:id="@id/sub_root_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/layout_token" android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20.0dp">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Token de Acesso" />
+                        <TextView android:textSize="10.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="10.0dp" android:text="Utilize seu token para fazer login em outros dispositivos de forma facil e rápido:" />
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <androidx.cardview.widget.CardView android:id="@id/copy_code" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="@drawable/poster_holder" app:cardBackgroundColor="#fff" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp">
+                                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_3sdp">
+                                    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_baseline_key_24" android:layout_marginStart="5.0dp" app:tint="@color/black" />
+                                    <TextView android:textStyle="bold" android:textColor="@color/black" android:id="@id/code" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CF536489" android:textAllCaps="true" android:fontFamily="@font/inconsolata" />
+                                </LinearLayout>
+                            </androidx.cardview.widget.CardView>
+                            <androidx.cardview.widget.CardView android:id="@id/token_view" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent" android:foreground="@drawable/poster_holder" android:layout_marginStart="5.0dp" app:cardCornerRadius="5.0dp">
+                                <LinearLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_3sdp">
+                                    <ImageView android:id="@id/eye_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_visible" />
+                                </LinearLayout>
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+                        <TextView android:textSize="9.0sp" android:textStyle="italic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="5.0dp" android:text="Sempre que um dispositivo fizer conexão através do token de acesso ele será alterado e exibido no Histórico de Dispositivos." />
+                        <TextView android:textSize="10.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Você pode desconectar qualquer dispositivo da sua conta pressionando sobre o nome dele" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <RelativeLayout android:orientation="horizontal" android:id="@id/history_layout_title" android:background="@color/black_transparent" android:layout_width="match_parent" android:layout_height="48.0dp">
+                <View android:id="@id/history_view" android:layout_width="5.0dp" android:layout_height="match_parent" />
+                <TextView android:textSize="20.0sp" android:textColor="@color/white" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Histórico de Dispositivos" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+            </RelativeLayout>
+            <TextView android:textSize="18.0sp" android:layout_gravity="center" android:id="@id/no_history_tv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/no_subscription_history" />
+            <LinearLayout android:orientation="vertical" android:id="@id/sub_history_layout" android:background="@color/black_transparent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/history_header_layout" android:background="@color/black_1_transarent" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="6.0">
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="#" android:layout_weight="0.33" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Nome" android:layout_weight="1.14" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Ip" android:layout_weight="1.14" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Data" android:layout_weight="1.14" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Última Atividade" android:layout_weight="1.13" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/status" android:layout_weight="1.12" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="@dimen/_140sdp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="match_parent" android:layout_height="380.0dp" android:src="@drawable/bg_no_item_city" android:layout_alignParentBottom="true" android:contentDescription="TODO" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xxlarge" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:textStyle="bold" android:textColor="@color/grey_90" android:id="@id/tv_noitem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:text="@string/no_internet" />
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/grey_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_medium" android:textAlignment="center" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

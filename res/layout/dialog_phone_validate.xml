@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/phone" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Verificação de Conta" android:layout_weight="1.0" android:textAlignment="center" />
+            <ImageView android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:focusable="true" android:clickable="true" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Precisamos verificar se você é um usuário valido, para isso siga as etapas para verificar sua conta\n\nEnvie uma mensagem para o whatsapp:" android:textAlignment="center" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="15.0dp" android:text="+55 11 123456789" android:textAlignment="center" />
+            <TextView android:textSize="12.0sp" android:textStyle="italic" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="Com a seguinte mensagem: 'Código de acesso'" android:textAlignment="center" />
+            <Button android:textColor="@color/white" android:id="@id/btn_open_whatsapp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Abrir Whatsapp" android:textAllCaps="false" android:backgroundTint="@color/green_500" />
+            <TextView android:textSize="12.0sp" android:textStyle="italic" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="Após ter recebido o seu código de ativação utilize-o abaixo para ativar sua conta" android:textAlignment="center" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Código:" />
+            <EditText android:id="@id/code_input" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="55.0dp" android:hint="ABC123" android:singleLine="true" android:maxLength="10" android:inputType="textEmailAddress|textNoSuggestions" android:imeOptions="actionDone" android:textAllCaps="true" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:textColor="@color/white" android:id="@id/btn_validate" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Confirmar" android:textAllCaps="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

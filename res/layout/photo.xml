@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:orientation="vertical" android:id="@id/item" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:foreground="@drawable/poster_holder" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:orientation="vertical" android:id="@id/image_profile" android:layout_width="@dimen/_70sdp" android:layout_height="wrap_content">
+            <ImageView android:id="@id/image" android:layout_width="match_parent" android:layout_height="@dimen/_65sdp" android:src="@drawable/poster_placeholder" android:scaleType="fitXY" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:id="@id/price_photo" android:background="@color/green_500" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/image_profile">
+            <ImageView android:background="@drawable/ic_money" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/price_photo_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5,90" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

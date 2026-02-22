@@ -1,0 +1,61 @@
+.class public abstract Lio/nn/lpop/Hg$b;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/nn/lpop/Hg;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "b"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract a()Lio/nn/lpop/Hg;
+.end method
+
+.method public abstract b(Lio/nn/lpop/Hg$a;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract c(Ljava/lang/String;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract d(Ljava/lang/String;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract e(Ljava/lang/String;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract f(Ljava/lang/String;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract g(Ljava/lang/String;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract h(Ljava/lang/String;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract i(Lio/nn/lpop/Hg$d;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract j(I)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract k(Ljava/lang/String;)Lio/nn/lpop/Hg$b;
+.end method
+
+.method public abstract l(Lio/nn/lpop/Hg$e;)Lio/nn/lpop/Hg$b;
+.end method

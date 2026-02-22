@@ -1,0 +1,73 @@
+.class public final Lio/nn/lpop/la0;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lio/nn/lpop/hu;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lio/nn/lpop/la0$a;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a()Lio/nn/lpop/la0;
+    .locals 1
+
+    invoke-static {}, Lio/nn/lpop/la0$a;->a()Lio/nn/lpop/la0;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static b()Lio/nn/lpop/Cc;
+    .locals 2
+
+    invoke-static {}, Lio/nn/lpop/ka0;->a()Lio/nn/lpop/Cc;
+
+    move-result-object v0
+
+    const-string v1, "Cannot return null from a non-@Nullable @Provides method"
+
+    invoke-static {v0, v1}, Lio/nn/lpop/VT;->c(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lio/nn/lpop/Cc;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public c()Lio/nn/lpop/Cc;
+    .locals 1
+
+    invoke-static {}, Lio/nn/lpop/la0;->b()Lio/nn/lpop/Cc;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic get()Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p0}, Lio/nn/lpop/la0;->c()Lio/nn/lpop/Cc;
+
+    move-result-object v0
+
+    return-object v0
+.end method

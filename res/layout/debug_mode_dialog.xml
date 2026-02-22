@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="64.0dp" android:scaleType="center" android:contentDescription="@string/app_name" />
+    <EditText android:id="@id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="4.0dp" android:layout_marginBottom="16.0dp" android:hint="Senha" android:inputType="textPassword" android:fontFamily="sans-serif" />
+</LinearLayout>

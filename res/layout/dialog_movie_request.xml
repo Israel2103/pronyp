@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/outline_movie_24" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Fazer pedido" android:layout_weight="1.0" android:textAlignment="center" />
+            <ImageView android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:focusable="true" android:clickable="true" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/white" android:padding="5.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Preencha todos os campos abaixo com atenção para efetuar o seu pedido" android:textAlignment="center" />
+            <LinearLayout android:id="@id/spinnerLayout" android:background="@drawable/gray_border_back" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="10.0dp" android:layout_weight="1.0">
+                <Spinner android:id="@id/type_request" android:layout_width="match_parent" android:layout_height="match_parent" android:prompt="@string/idade_select" />
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/white" android:nextFocusDown="@id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+                <com.google.android.material.textfield.TextInputEditText android:textColorHint="@color/white" android:id="@id/request_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nome do que você quer pedir" android:maxLines="1" android:singleLine="true" android:maxLength="200" android:inputType="textEmailAddress" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/white" android:nextFocusDown="@id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+                <com.google.android.material.textfield.TextInputEditText android:textColorHint="@color/white" android:id="@id/details_request" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Informações Adicionais" android:maxLines="1" android:singleLine="true" android:maxLength="300" android:inputType="textEmailAddress" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <Button android:textColor="@color/white" android:id="@id/send_request" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Enviar" android:textAllCaps="false" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

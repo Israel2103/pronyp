@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/item_view" android:background="?selectableItemBackground" android:padding="13.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/file_iv" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/outline_movie_24" android:layout_centerVertical="true" android:contentDescription="file" />
+    <TextView android:textSize="15.0sp" android:ellipsize="middle" android:id="@id/file_name_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/file_iv" />
+    <TextView android:textSize="12.0sp" android:id="@id/file_size_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_below="@id/file_name_tv" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/file_iv" />
+    <TextView android:textSize="12.0sp" android:gravity="end" android:id="@id/date_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_below="@id/file_name_tv" android:layout_marginStart="8.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

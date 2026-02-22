@@ -1,0 +1,58 @@
+.class public final synthetic Lcom/google/android/gms/measurement/internal/z2;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/google/android/gms/measurement/internal/Y2;
+
+.field public final synthetic b:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/google/android/gms/measurement/internal/Y2;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/measurement/internal/z2;->a:Lcom/google/android/gms/measurement/internal/Y2;
+
+    iput-object p2, p0, Lcom/google/android/gms/measurement/internal/z2;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/google/android/gms/measurement/internal/z2;->a:Lcom/google/android/gms/measurement/internal/Y2;
+
+    iget-object v1, p0, Lcom/google/android/gms/measurement/internal/z2;->b:Ljava/lang/String;
+
+    iget-object v2, v0, Lcom/google/android/gms/measurement/internal/r2;->a:Lcom/google/android/gms/measurement/internal/Y1;
+
+    invoke-virtual {v2}, Lcom/google/android/gms/measurement/internal/Y1;->B()Lcom/google/android/gms/measurement/internal/m1;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v1}, Lcom/google/android/gms/measurement/internal/m1;->w(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    iget-object v0, v0, Lcom/google/android/gms/measurement/internal/r2;->a:Lcom/google/android/gms/measurement/internal/Y1;
+
+    invoke-virtual {v0}, Lcom/google/android/gms/measurement/internal/Y1;->B()Lcom/google/android/gms/measurement/internal/m1;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/google/android/gms/measurement/internal/m1;->v()V
+
+    :cond_0
+    return-void
+.end method

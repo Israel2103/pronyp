@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="-8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@null" android:background="@color/black_window_light" android:layout_width="match_parent" android:layout_height="56.0dp" android:weightSum="100.0" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="64.0dp" android:layout_weight="12.0" />
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="64.0dp" android:layout_weight="83.33" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="66.0dp" android:weightSum="100.0" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="66.0dp" android:layout_weight="12.0">
+            <RelativeLayout android:gravity="center_horizontal" android:id="@id/teste" android:background="@drawable/icon_button_play" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:background="@color/black_window_light" android:layout_width="wrap_content" android:layout_height="56.0dp" android:layout_weight="84.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@null" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="16.66">
+                <ImageView android:id="@null" android:background="@drawable/outline_movie_24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:layout_marginBottom="2.0dp" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/white" android:id="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:text="@string/movie" android:drawablePadding="0.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="16.66">
+                <ImageView android:id="@null" android:background="@drawable/menu_tvseries_item" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/white" android:id="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:text="@string/tv_series" android:drawablePadding="0.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="16.66">
+                <ImageView android:id="@null" android:background="@drawable/outline_live_tv_24" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/white" android:id="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:text="@string/live" android:drawablePadding="0.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="16.66">
+                <ImageView android:id="@null" android:background="@drawable/icon_anime_naruto" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/white" android:id="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:text="Animes" android:drawablePadding="0.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="16.66">
+                <ImageView android:id="@null" android:background="@drawable/ic_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/white" android:id="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:text="Mais" android:drawablePadding="0.0dp" android:textAlignment="center" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="@dimen/spacing_medium" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/spacing_medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="15.0dp" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_search_white" android:contentDescription="Lupa" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:padding="15.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Pesquisar" android:layout_weight="1.0" android:textAlignment="center" />
+            <ImageView android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:focusable="true" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:src="@drawable/ic_close" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:hint="Digite para pesquisar" app:boxBackgroundMode="filled" app:boxCornerRadiusBottomEnd="0.0dp" app:boxCornerRadiusBottomStart="0.0dp" app:boxCornerRadiusTopEnd="0.0dp" app:boxCornerRadiusTopStart="0.0dp">
+                <com.google.android.material.textfield.TextInputEditText android:id="@id/search_input" android:background="@color/transparent" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:maxLength="70" android:inputType="textNoSuggestions" android:imeOptions="actionSearch" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView android:textSize="@dimen/_10sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filtrar por:" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:weightSum="2.0">
+                <androidx.cardview.widget.CardView android:id="@id/filter_movies" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="40.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" app:cardCornerRadius="5.0dp">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/outline_movie_24" />
+                        <TextView android:textSize="@dimen/_11sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filmes" android:layout_marginStart="5.0dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@id/filter_tvseries" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="40.0dp" android:foreground="@drawable/poster_holder" android:layout_weight="1.0" android:layout_marginStart="5.0dp" app:cardCornerRadius="5.0dp">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/menu_tvseries_item" />
+                        <TextView android:textSize="@dimen/_11sdp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Séries" android:layout_marginStart="5.0dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+            <TextView android:textSize="@dimen/_10sdp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/results_search" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="%total% Resultados" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/text_notfound" android:padding="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nada encontrado" android:textAlignment="center" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/default_text" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:text="Enquanto você digitar os resultados serão exibidos aqui." android:textAlignment="center" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
